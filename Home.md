@@ -1,0 +1,1 @@
+BaxterSec es una plataforma de análisis OSINT orientada a la identificación de activos digitales, vulnerabilidades y riesgos de seguridad asociados a un dominio. Su objetivo es centralizar la información recolectada, generar hallazgos con evidencia y asignar un nivel de riesgo que facilite la evaluación de la postura de ciberseguridad de una organización.
